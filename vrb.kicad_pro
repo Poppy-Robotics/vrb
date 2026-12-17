@@ -747,7 +747,7 @@
           "show": false
         }
       ],
-      "filter_string": "22",
+      "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": false,
       "name": "",
@@ -834,6 +834,10 @@
     [
       "53fb684c-a818-4a68-ae59-cf7ed92ccec0",
       "Telemetry Radio"
+    ],
+    [
+      "22a045a7-3b9e-42c6-a0a2-35da23f60f3e",
+      "CAN Power Mux"
     ],
     [
       "610a5fc1-0ecb-4afd-872f-88c90912566f",

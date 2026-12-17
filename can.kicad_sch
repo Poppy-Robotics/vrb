@@ -3953,7 +3953,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100K"
+		(property "Value" "10K"
 			(at 40.132 39.37 0)
 			(effects
 				(font
